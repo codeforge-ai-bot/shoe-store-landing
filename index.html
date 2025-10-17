@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SoleLux | Premium Shoe Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="SoleLux Home">SoleLux</a>
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top-hero">
+    <div class="container hero-content">
+      <h1>Premium footwear that elevates every step</h1>
+      <p>Dark, minimal, and exclusive. Crafted for longevity, comfort, and a modern premium aesthetic.</p>
+      <div class="cta-row">
+        <a href="#shop" class="btn btn-primary">Shop Now</a>
+        <a href="#collections" class="btn btn-ghost">Explore Collections</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="shoe-shape"></div>
+      <div class="shoe-glow"></div>
+    </div>
+  </section>
+
+  <section id="collections" class="collections container">
+    <h2>Collections</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1520975669767-9c6a6e5a9e1b?q=80&w=1200&auto=format&fit=crop');"></div>
+        <div class="card-content">
+          <h3>Everyday Luxe</h3>
+          <p>Effortless style with premium leathers and subtle details.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1520975867599-0f540a0f7c25?q=80&w=1200&auto=format&fit=crop');"></div>
+        <div class="card-content">
+          <h3>Performance Elite</h3>
+          <p>Lightweight comfort for your active days.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1516821298120-0d87f081e04b?q=80&w=1200&auto=format&fit=crop');"></div>
+        <div class="card-content">
+          <h3>Timeless Classics</h3>
+          <p>Iconic silhouettes with a premium finish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="shop container">
+    <h2>Shop Best Sellers</h2>
+    <div class="grid product-grid">
+      <article class="product">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1528712306093-b6a4f77b58a8?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="info">
+          <h4>Limited Runner</h4>
+          <p class="price">$199</p>
+        </div>
+      </article>
+      <article class="product">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1599059484020-9c9c0f5a9c3a?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="info">
+          <h4>Midnight Court</h4>
+          <p class="price">$239</p>
+        </div>
+      </article>
+      <article class="product">
+        <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1528701800480-3b7b9a6f06f0?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="info">
+          <h4>City Glide</h4>
+          <p class="price">$189</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <h2>About SoleLux</h2>
+    <p>We craft premium footwear with attention to detail, longevity, and comfort. Every pair is handmade with the finest materials and a modern, timeless silhouette.</p>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h2>Stay in the loop</h2>
+    <form class="newsletter" onsubmit="return false;">
+      <input type="email" placeholder="Your email" aria-label="Email address" required/>
+      <button type="submit" class="btn btn-primary">Join</button>
+    </form>
+  </section>
+
+  <footer class="site-footer container">
+    <p>&copy; 2025 SoleLux. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
